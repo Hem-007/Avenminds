@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css?family=Raleway:400,400i,500,500i,600,600i,700,700i,800,800i');
+@import url('https://fonts.googleapis.com/css2?family=Amiri&display=swap');
+@import url('/css/bootstrap.min.css');
+@import url('/css/font-awesome.min.css');
+@import url('/css/owl.carousel.css');
+@import url('/css/style.css');
+
+/* Full-width layout: override default Vite #root container */
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  text-align: initial;
+  border: none;
+  min-height: 100svh;
+}
+
+/* Matches inline overrides from original index.html (scoped to home) */
+.home-page,
+.home-page p,
+.home-page li,
+.home-page span,
+.home-page input,
+.home-page textarea {
+  font-family: 'Times New Roman', Times, serif !important;
+}
+
+.home-page h1,
+.home-page h2,
+.home-page h3,
+.home-page h4,
+.home-page h5,
+.home-page h6 {
+  font-family: 'Bodoni MT', serif !important;
+}
+
+.home-page form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-page form .form-control {
+  margin-bottom: 15px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.home-page .signup-btn {
+  margin-top: 10px;
+}

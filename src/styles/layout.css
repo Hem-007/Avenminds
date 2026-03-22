@@ -1,0 +1,19 @@
+/* Footer typography (from index.html inline overrides) */
+.footer-section,
+.footer-section p,
+.footer-section li,
+.footer-section a,
+.footer-menu li a,
+.copyright,
+.footer-section h4 {
+  font-family: 'Amiri', serif !important;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Mobile menu open state (replaces jQuery slideToggle on .main-menu) */
+@media only screen and (max-width: 767px) {
+  .main-menu.nav-open {
+    display: block !important;
+  }
+}
